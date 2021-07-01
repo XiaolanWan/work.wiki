@@ -11,5 +11,5 @@ Today we learned:
 9. innerHTML
 ...
 
-Here is my link to my JStest code click here
+Here is my link to my JStest code
 [click here](https://xiaolanwan.github.io/work/JStest.html)
